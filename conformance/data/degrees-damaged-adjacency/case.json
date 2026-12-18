@@ -1,0 +1,36 @@
+{
+  "name": "data/degrees-damaged-adjacency",
+  "description": "Degrees of all persons from the ordered_by_source offsets. Every adjacency file is damaged and no property file is present, so the call passes only if it reads the metadata, the count files and the offset files and nothing else.",
+  "operation": "degrees",
+  "graph": "graph/ldbc_sample.graph.yml",
+  "edge": {
+    "src_type": "person",
+    "edge_type": "knows",
+    "dst_type": "person"
+  },
+  "adj_list": "ordered_by_source",
+  "range": {
+    "begin": {
+      "type": "int64",
+      "value": "0"
+    },
+    "end": {
+      "type": "int64",
+      "value": "903"
+    }
+  },
+  "reads_data": true,
+  "damaged_files": [
+    "edge/person_knows_person/ordered_by_source/adj_list/part0/chunk0",
+    "edge/person_knows_person/ordered_by_source/adj_list/part1/chunk0",
+    "edge/person_knows_person/ordered_by_source/adj_list/part2/chunk0",
+    "edge/person_knows_person/ordered_by_source/adj_list/part2/chunk1",
+    "edge/person_knows_person/ordered_by_source/adj_list/part3/chunk0",
+    "edge/person_knows_person/ordered_by_source/adj_list/part4/chunk0",
+    "edge/person_knows_person/ordered_by_source/adj_list/part5/chunk0",
+    "edge/person_knows_person/ordered_by_source/adj_list/part6/chunk0",
+    "edge/person_knows_person/ordered_by_source/adj_list/part7/chunk0",
+    "edge/person_knows_person/ordered_by_source/adj_list/part8/chunk0",
+    "edge/person_knows_person/ordered_by_source/adj_list/part9/chunk0"
+  ]
+}

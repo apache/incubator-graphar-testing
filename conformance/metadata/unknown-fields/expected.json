@@ -1,0 +1,83 @@
+{
+  "result": {
+    "name": "ldbc_sample",
+    "vertices": [
+      {
+        "type": "person",
+        "chunk_size": {
+          "type": "int64",
+          "value": "100"
+        },
+        "property_groups": [
+          {
+            "file_type": "parquet",
+            "properties": [
+              {
+                "name": "id",
+                "data_type": "int64",
+                "is_primary": true
+              }
+            ]
+          },
+          {
+            "file_type": "parquet",
+            "properties": [
+              {
+                "name": "firstName",
+                "data_type": "string",
+                "is_primary": false
+              },
+              {
+                "name": "lastName",
+                "data_type": "string",
+                "is_primary": false
+              },
+              {
+                "name": "gender",
+                "data_type": "string",
+                "is_primary": false
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "edges": [
+      {
+        "src_type": "person",
+        "edge_type": "knows",
+        "dst_type": "person",
+        "chunk_size": {
+          "type": "int64",
+          "value": "1024"
+        },
+        "src_chunk_size": {
+          "type": "int64",
+          "value": "100"
+        },
+        "dst_chunk_size": {
+          "type": "int64",
+          "value": "100"
+        },
+        "directed": false,
+        "adj_lists": [
+          "ordered_by_dest",
+          "ordered_by_source",
+          "unordered_by_source"
+        ],
+        "property_groups": [
+          {
+            "file_type": "parquet",
+            "properties": [
+              {
+                "name": "creationDate",
+                "data_type": "string",
+                "is_primary": false
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

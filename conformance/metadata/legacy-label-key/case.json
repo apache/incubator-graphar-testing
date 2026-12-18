@@ -1,0 +1,7 @@
+{
+  "name": "metadata/legacy-label-key",
+  "description": "The vertex type is given with the old key 'label' instead of 'type'. Readers must not take 'label' as the type.",
+  "operation": "load_graph_info",
+  "graph": "graph/ldbc_sample.graph.yml",
+  "reads_data": false
+}
