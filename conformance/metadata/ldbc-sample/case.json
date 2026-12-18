@@ -1,0 +1,7 @@
+{
+  "name": "metadata/ldbc-sample",
+  "description": "The metadata of ldbc_sample: one vertex type and one edge type with three adjacency lists.",
+  "operation": "load_graph_info",
+  "graph": "graph/ldbc_sample.graph.yml",
+  "reads_data": false
+}

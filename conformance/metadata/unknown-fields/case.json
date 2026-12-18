@@ -1,0 +1,7 @@
+{
+  "name": "metadata/unknown-fields",
+  "description": "Fields that the reader does not know are ignored on every level (graph, vertex, property group, property, edge, adjacency list). The result equals metadata/ldbc-sample.",
+  "operation": "load_graph_info",
+  "graph": "graph/ldbc_sample.graph.yml",
+  "reads_data": false
+}

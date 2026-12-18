@@ -1,0 +1,7 @@
+{
+  "name": "metadata/missing-vertex-type",
+  "description": "The vertex metadata has no type.",
+  "operation": "load_graph_info",
+  "graph": "graph/ldbc_sample.graph.yml",
+  "reads_data": false
+}
