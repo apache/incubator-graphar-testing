@@ -90,7 +90,7 @@ Loads the graph YAML and the vertex and edge YAML files it lists. The result:
 - `vertices`: for each vertex type, `type`, `chunk_size` and `property_groups`;
 - `edges`: for each edge type, `src_type`, `edge_type`, `dst_type`, `chunk_size`, `src_chunk_size`, `dst_chunk_size`, `directed`, the sorted names of its `adj_lists` and its `property_groups`.
 
-A property group has `file_type` and `properties`. A property has `name`, `data_type` and `is_primary`. Vertices and edges are listed in the order of the graph YAML.
+A property group has `file_type` and `properties`. A property has `name`, `data_type` and `is_primary`. The format does not give the order of the `vertices` and `edges` lists of the graph YAML a meaning, so the result does not keep it: vertices are sorted by `type`, and edges by `src_type`, then `edge_type`, then `dst_type`.
 
 ### degrees
 

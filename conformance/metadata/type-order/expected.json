@@ -1,0 +1,91 @@
+{
+  "result": {
+    "name": "type_order",
+    "vertices": [
+      {
+        "type": "person",
+        "chunk_size": {
+          "type": "int64",
+          "value": "100"
+        },
+        "property_groups": [
+          {
+            "file_type": "parquet",
+            "properties": [
+              {
+                "name": "id",
+                "data_type": "int64",
+                "is_primary": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "software",
+        "chunk_size": {
+          "type": "int64",
+          "value": "100"
+        },
+        "property_groups": [
+          {
+            "file_type": "parquet",
+            "properties": [
+              {
+                "name": "id",
+                "data_type": "int64",
+                "is_primary": true
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "edges": [
+      {
+        "src_type": "person",
+        "edge_type": "created",
+        "dst_type": "software",
+        "chunk_size": {
+          "type": "int64",
+          "value": "1024"
+        },
+        "src_chunk_size": {
+          "type": "int64",
+          "value": "100"
+        },
+        "dst_chunk_size": {
+          "type": "int64",
+          "value": "100"
+        },
+        "directed": false,
+        "adj_lists": [
+          "ordered_by_source"
+        ],
+        "property_groups": []
+      },
+      {
+        "src_type": "person",
+        "edge_type": "knows",
+        "dst_type": "person",
+        "chunk_size": {
+          "type": "int64",
+          "value": "1024"
+        },
+        "src_chunk_size": {
+          "type": "int64",
+          "value": "100"
+        },
+        "dst_chunk_size": {
+          "type": "int64",
+          "value": "100"
+        },
+        "directed": false,
+        "adj_lists": [
+          "ordered_by_source"
+        ],
+        "property_groups": []
+      }
+    ]
+  }
+}
