@@ -1,0 +1,7 @@
+{
+  "name": "metadata/type-order",
+  "description": "The graph YAML lists vertices and edges out of type order, and the edge files are named so that sorting them by file name does not give the type order either. The format gives the order of these lists no meaning, so the result has vertices sorted by type and edges sorted by src_type, edge_type, dst_type.",
+  "operation": "load_graph_info",
+  "graph": "graph/type_order.graph.yml",
+  "reads_data": false
+}
