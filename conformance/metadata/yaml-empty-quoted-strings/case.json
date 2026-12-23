@@ -1,0 +1,7 @@
+{
+  "name": "metadata/yaml-empty-quoted-strings",
+  "description": "The metadata of ldbc-sample with empty quoted strings as optional prefixes, in both quote styles.",
+  "operation": "load_graph_info",
+  "graph": "graph/ldbc_sample.graph.yml",
+  "reads_data": false
+}
