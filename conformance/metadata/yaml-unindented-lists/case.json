@@ -1,0 +1,7 @@
+{
+  "name": "metadata/yaml-unindented-lists",
+  "description": "The metadata of ldbc-sample with every list at the indentation of its key, as PyYAML and serde_yaml write it.",
+  "operation": "load_graph_info",
+  "graph": "graph/ldbc_sample.graph.yml",
+  "reads_data": false
+}
