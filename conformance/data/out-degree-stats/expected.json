@@ -1,0 +1,158 @@
+{
+  "result": {
+    "edges": {
+      "type": "int64",
+      "value": "6626"
+    },
+    "max_degree": {
+      "type": "int64",
+      "value": "104"
+    },
+    "vertices_with_edges": {
+      "type": "int64",
+      "value": "695"
+    },
+    "vertex_chunks": [
+      {
+        "edges": {
+          "type": "int64",
+          "value": "667"
+        },
+        "max_degree": {
+          "type": "int64",
+          "value": "36"
+        },
+        "vertices_with_edges": {
+          "type": "int64",
+          "value": "77"
+        }
+      },
+      {
+        "edges": {
+          "type": "int64",
+          "value": "644"
+        },
+        "max_degree": {
+          "type": "int64",
+          "value": "67"
+        },
+        "vertices_with_edges": {
+          "type": "int64",
+          "value": "78"
+        }
+      },
+      {
+        "edges": {
+          "type": "int64",
+          "value": "1077"
+        },
+        "max_degree": {
+          "type": "int64",
+          "value": "73"
+        },
+        "vertices_with_edges": {
+          "type": "int64",
+          "value": "80"
+        }
+      },
+      {
+        "edges": {
+          "type": "int64",
+          "value": "752"
+        },
+        "max_degree": {
+          "type": "int64",
+          "value": "66"
+        },
+        "vertices_with_edges": {
+          "type": "int64",
+          "value": "80"
+        }
+      },
+      {
+        "edges": {
+          "type": "int64",
+          "value": "638"
+        },
+        "max_degree": {
+          "type": "int64",
+          "value": "56"
+        },
+        "vertices_with_edges": {
+          "type": "int64",
+          "value": "80"
+        }
+      },
+      {
+        "edges": {
+          "type": "int64",
+          "value": "796"
+        },
+        "max_degree": {
+          "type": "int64",
+          "value": "59"
+        },
+        "vertices_with_edges": {
+          "type": "int64",
+          "value": "75"
+        }
+      },
+      {
+        "edges": {
+          "type": "int64",
+          "value": "609"
+        },
+        "max_degree": {
+          "type": "int64",
+          "value": "35"
+        },
+        "vertices_with_edges": {
+          "type": "int64",
+          "value": "74"
+        }
+      },
+      {
+        "edges": {
+          "type": "int64",
+          "value": "741"
+        },
+        "max_degree": {
+          "type": "int64",
+          "value": "104"
+        },
+        "vertices_with_edges": {
+          "type": "int64",
+          "value": "75"
+        }
+      },
+      {
+        "edges": {
+          "type": "int64",
+          "value": "698"
+        },
+        "max_degree": {
+          "type": "int64",
+          "value": "52"
+        },
+        "vertices_with_edges": {
+          "type": "int64",
+          "value": "74"
+        }
+      },
+      {
+        "edges": {
+          "type": "int64",
+          "value": "4"
+        },
+        "max_degree": {
+          "type": "int64",
+          "value": "3"
+        },
+        "vertices_with_edges": {
+          "type": "int64",
+          "value": "2"
+        }
+      }
+    ]
+  }
+}

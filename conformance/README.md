@@ -96,6 +96,16 @@ A property group has `file_type` and `properties`. A property has `name`, `data_
 
 Returns the number of edges of each vertex in a range, from the offset files of an ordered adjacency list. Extra fields in `case.json`: `edge` (`src_type`, `edge_type`, `dst_type`), `adj_list`, and `range` with INT64 `begin` (included) and `end` (excluded). The result has `degrees`, one value per vertex of the range, and their `sum`.
 
+### degree_stats
+
+Returns statistics of the vertex degrees of one ordered adjacency list, from its offset files. Extra fields in `case.json`: `edge` and `adj_list`, as for `degrees`. With `ordered_by_source` these are out-degrees, with `ordered_by_dest` in-degrees. The result has these INT64 values for the whole vertex type:
+
+- `edges`: the number of edges, so the average degree is `edges` divided by the vertex count;
+- `max_degree`: the largest degree;
+- `vertices_with_edges`: the number of vertices whose degree is not 0.
+
+`vertex_chunks` holds the same three values for each vertex chunk, in the order of the chunks. An implementation that has no statistics per chunk compares only the values for the whole type.
+
 ## Damaged files
 
 Some cases check that a call does not read files it does not need. Those files are replaced with text that is not a valid data file, and `case.json` lists them in `damaged_files`. If an implementation reads one of them, the call fails or returns a wrong result.
